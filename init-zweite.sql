@@ -61,6 +61,18 @@ CREATE TABLE IF NOT EXISTS strafkisten_log (
     FOREIGN KEY (strafkistenId) REFERENCES strafkisten(id)
 );
 
+-- Monatliche Abrechnung der Geld-Strafen (siehe migrations/2026-08-28_strafen_monatlich.sql)
+CREATE TABLE IF NOT EXISTS strafen_monat (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    spielerId INT NOT NULL,
+    monat CHAR(7) NOT NULL,
+    geld INT NOT NULL DEFAULT 0,
+    bezahlt BOOLEAN NOT NULL DEFAULT FALSE,
+    bezahlt_am DATETIME NULL,
+    UNIQUE KEY unique_spieler_monat (spielerId, monat),
+    FOREIGN KEY (spielerId) REFERENCES kader(id)
+);
+
 CREATE TABLE IF NOT EXISTS kasse (
   id INT AUTO_INCREMENT PRIMARY KEY,
   spieler_id INT NOT NULL,
