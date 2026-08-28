@@ -16,6 +16,7 @@ export default defineEventHandler(async (event) => {
         await connection.execute(`DELETE FROM tunnel WHERE spielerId = ?;`, [spielerId]);
         await connection.execute(`DELETE FROM material WHERE spielerId = ?;`, [spielerId]);
         await connection.execute(`DELETE FROM spieler_strafen WHERE spielerId = ?;`, [spielerId]);
+        await connection.execute(`DELETE FROM strafen_monat WHERE spielerId = ?;`, [spielerId]);
         await connection.execute(`DELETE FROM strafkisten_log WHERE spielerId = ?;`, [spielerId]);
         // Keine FK-Constraint, aber gehört ebenfalls zum Spieler:
         await connection.execute(`DELETE FROM kasse WHERE spieler_id = ?;`, [spielerId]);
