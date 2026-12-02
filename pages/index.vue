@@ -98,15 +98,15 @@
                 <div class="absolute -inset-1">
                     <div class="w-full h-full rotate-180 opacity-30 blur-lg filter bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600"></div>
                 </div>
-                <RouterLink to="/feed">
+                <RouterLink to="/chronik">
                     <div class="relative overflow-hidden bg-white shadow-md rounded-xl h-full cursor-pointer">
                         <div class="p-9">
                             <svg width="48px" height="48px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M4 11C4 7.22876 4 5.34315 5.17157 4.17157C6.34315 3 8.22876 3 12 3H14C17.7712 3 19.6569 3 20.8284 4.17157C22 5.34315 22 7.22876 22 11V13C22 16.7712 22 18.6569 20.8284 19.8284C19.6569 21 17.7712 21 14 21H12C8.22876 21 6.34315 21 5.17157 19.8284C4 18.6569 4 16.7712 4 13V11Z" stroke="#000000" stroke-width="2"/><path d="M9 8H15M9 12H15M9 16H12" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
                                 <path d="M2 9L2 15" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
                             </svg>
-                            <h3 class="mt-6 text-2xl font-bold text-gray-900 sm:mt-10">News-Feed</h3>
-                            <p class="mt-6 text-base text-gray-600">Alle aktuellen Ereignisse – Strafen, Bier und Material auf einen Blick.</p>
+                            <h3 class="mt-6 text-2xl font-bold text-gray-900 sm:mt-10">Chronik</h3>
+                            <p class="mt-6 text-base text-gray-600">Alle Strafen, Bierkisten und Material – filterbar nach Spieler und Kategorie.</p>
                         </div>
                     </div>
                 </RouterLink>
